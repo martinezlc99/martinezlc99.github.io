@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDIT: Update title, description, canonical URL, and Open Graph tags with your details -->
+  <title>Luis C. Martinez — Systems &amp; Software Engineering</title>
+  <meta name="description" content="Personal website and engineering portfolio of Luis C. Martinez: selected projects, work experience, writing, and resume.">
+  <link rel="canonical" href="https://martinezlc99.github.io/">
+  <meta property="og:title" content="Luis C. Martinez — Systems &amp; Software Engineering">
+  <meta property="og:description" content="Selected engineering projects, experience, writing, and resume.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://martinezlc99.github.io/">
+  <meta name="theme-color" content="#ffffff">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Top Navigation -->
+  <header class="top-nav">
+    <div class="container nav-container">
+      <!-- EDIT: Replace with your name -->
+      <a href="#About" class="nav-name" data-tab-target="About">Luis C. Martinez</a>
+      <nav aria-label="Primary">
+        <ul class="nav-menu-horizontal" role="tablist" aria-label="Site sections">
+          <li role="presentation">
+            <a class="main-site-tab" id="tab-about" href="#About" role="tab" aria-controls="About" aria-selected="true" tabindex="0">About</a>
+          </li>
+          <li role="presentation">
+            <a class="main-site-tab" id="tab-projects" href="#Projects" role="tab" aria-controls="Projects" aria-selected="false" tabindex="-1">Projects</a>
+          </li>
+          <li role="presentation">
+            <a class="main-site-tab" id="tab-experience" href="#Experience" role="tab" aria-controls="Experience" aria-selected="false" tabindex="-1">Experience</a>
+          </li>
+          <li role="presentation">
+            <a class="main-site-tab" id="tab-writing" href="#Writing" role="tab" aria-controls="Writing" aria-selected="false" tabindex="-1">Writing</a>
+          </li>
+          <li role="presentation">
+            <a class="main-site-tab" id="tab-resume" href="#Resume" role="tab" aria-controls="Resume" aria-selected="false" tabindex="-1">Resume</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container main-container">
+    <div class="content-grid">
+      <!-- Sticky Left Profile Sidebar -->
+      <aside class="profile-column" aria-label="Profile sidebar">
+        <div class="profile-card">
+          <!-- EDIT: Replace assets/avatar-placeholder.svg with your headshot (e.g., assets/photo.jpg) -->
+          <figure class="profile-photo">
+            <img class="profile-image" src="assets/avatar-placeholder.svg" alt="Portrait of Luis C. Martinez" width="400" height="480">
+            <figcaption class="profile-caption">City, State · Summer 2026<br>(replace with your favorite caption)</figcaption>
+          </figure>
+
+          <!-- EDIT: Update your contact links, email, and location -->
+          <div class="profile-section">
+            <p class="eyebrow">Contact</p>
+            <ul class="stacked-list">
+              <li>
+                <a href="https://github.com/martinezlc99" target="_blank" rel="noopener">GitHub</a><span class="link-sep" aria-hidden="true">|</span><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><span class="link-sep" aria-hidden="true">|</span><a href="#Resume" data-tab-target="Resume">Resume</a>
+              </li>
+              <li><a href="mailto:martinezlc99@gmail.com">martinezlc99@gmail.com</a></li>
+              <li>Cedar Rapids, IA</li>
+            </ul>
+          </div>
+
+          <!-- EDIT: Customize your engineering focus areas -->
+          <div class="profile-section">
+            <p class="eyebrow">Focus Areas</p>
+            <ul class="interest-list">
+              <li>
+                <span class="interest-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1.5"></rect><rect x="3" y="14" width="18" height="6" rx="1.5"></rect><path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"></path></svg>
+                </span>
+                <span>Distributed Systems &amp; Backend</span>
+              </li>
+              <li>
+                <span class="interest-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M8 9l-3 3 3 3"></path><path d="M16 9l3 3-3 3"></path><path d="M13 6l-2 12"></path></svg>
+                </span>
+                <span>Developer Tools &amp; Infra</span>
+              </li>
+              <li>
+                <span class="interest-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18M9 20V9"></path></svg>
+                </span>
+                <span>Full-Stack Web Engineering</span>
+              </li>
+              <li>
+                <span class="interest-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"></circle><circle cx="6" cy="18" r="2"></circle><circle cx="18" cy="18" r="2"></circle><path d="M10.8 6.7L7.2 16.3M13.2 6.7l3.6 9.6M8 18h8"></path></svg>
+                </span>
+                <span>Applied AI &amp; Automation</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- EDIT: Short current status line -->
+          <div class="profile-section">
+            <p class="eyebrow">Currently</p>
+            <p class="profile-status"><span class="status-dot" aria-hidden="true"></span>Open to interesting engineering problems &amp; collaborations.</p>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Scrollable Content Column -->
+      <main id="main-content" class="content-column">
+
+        <!-- ==================== ABOUT TAB ==================== -->
+        <section class="section-block main-tab-panel" id="About" role="tabpanel" aria-labelledby="tab-about">
+          <h1 class="section-title centered">Introduction</h1>
+
+          <!-- EDIT: Replace intro paragraphs with your own bio -->
+          <div class="intro-prose">
+            <p>Hi, I'm <strong>Luis C. Martinez</strong>. I'm a software engineer focused on building reliable backend systems, crisp web interfaces, and practical developer tools. I care deeply about simple architectures, fast feedback loops, and software that stays easy to operate years after launch.</p>
+            <p>Right now I work on platform infrastructure and product tooling at <strong>Acme Systems</strong>. You can explore my selected <a class="inline-action-link" href="#Projects" data-tab-target="Projects">engineering projects</a>, read through my <a class="inline-action-link" href="#Experience" data-tab-target="Experience">full experience</a>, or grab a printable copy of my <a class="inline-action-link" href="#Resume" data-tab-target="Resume">resume</a>.</p>
+          </div>
+
+          <!-- EDIT: Update high-level credentials & collapsible items -->
+          <div id="credentials-content">
+            <div class="credential-group">
+              <div class="credential-group-header">
+                <p class="credential-group-title">Experience</p>
+                <a class="credential-group-link" href="#Experience" data-tab-target="Experience">Full timeline →</a>
+              </div>
+              <ul class="credential-list">
+                <li class="credential-emphasis"><strong>Senior Software Engineer</strong>, Acme Systems · City, State (2024–Present)</li>
+                <li class="credential-emphasis"><strong>Software Engineer</strong>, Northwind Labs · City, State (2022–2024)</li>
+              </ul>
+              <ul class="credential-list is-folded is-hidden">
+                <li><strong>Software Engineering Intern</strong>, Contoso Cloud · Remote (Summer 2021)</li>
+                <li><strong>Undergraduate Research Assistant</strong>, State University Systems Lab (2020–2021)</li>
+              </ul>
+              <button class="fold-toggle" type="button" aria-expanded="false" data-label-show="more" data-label-hide="less">
+                <span class="fold-label">more</span>
+                <svg class="fold-caret" viewBox="0 0 10 10" aria-hidden="true"><path d="M2.2 3.6 L5 6.4 L7.8 3.6" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              </button>
+            </div>
+
+            <div class="credential-group">
+              <p class="credential-group-title">Education</p>
+              <ul class="credential-list">
+                <li class="credential-emphasis"><strong>B.S. in Computer Science</strong>, State University (2018–2022)</li>
+              </ul>
+              <ul class="credential-list is-folded is-hidden">
+                <li>Coursework: Operating Systems, Distributed Systems, Databases, Computer Networks</li>
+                <li>Activities: Open-Source Club President, Teaching Assistant for Data Structures</li>
+              </ul>
+              <button class="fold-toggle" type="button" aria-expanded="false" data-label-show="more" data-label-hide="less">
+                <span class="fold-label">more</span>
+                <svg class="fold-caret" viewBox="0 0 10 10" aria-hidden="true"><path d="M2.2 3.6 L5 6.4 L7.8 3.6" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              </button>
+            </div>
+
+            <!-- EDIT: Personal, non-work "about me" note -->
+            <div class="about-me">
+              <button class="about-me-toggle" type="button" aria-expanded="false" aria-controls="about-me-panel">
+                <span class="about-me-sign" aria-hidden="true">+</span>
+                <span>about me</span>
+              </button>
+              <div class="about-me-panel" id="about-me-panel" hidden>
+                <p>Outside of engineering, I enjoy trail running, cooking slow weekend meals, photography, and reading history and architecture essays. I like making small tools that solve everyday annoyances — usually a script, a static page, or a tidy CLI.</p>
+                <p>This site intentionally ships with zero frameworks and no build step: just HTML, CSS, a tiny script, and GitHub Pages.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- EDIT: Update Recent Updates / News timeline -->
+          <div class="about-news">
+            <h2 class="section-title centered">Recent Updates</h2>
+
+            <div class="news-spotlight">
+              <p class="news-spotlight-label">Currently</p>
+              <ul class="news-spotlight-list">
+                <li>Launching this personal site and portfolio on GitHub Pages.</li>
+                <li>Building a lightweight task-queue observability dashboard in Go and TypeScript.</li>
+                <li>Writing short notes on reliability engineering and boring technology.</li>
+              </ul>
+            </div>
+
+            <div class="news-months">
+              <details class="news-month" open>
+                <summary>
+                  <span class="news-date">Dec 2026</span>
+                  <span class="news-summary-text">New personal site, sample engineering note</span>
+                  <span class="news-toggle-icon" aria-hidden="true"></span>
+                </summary>
+                <ul class="news-list">
+                  <li>
+                    <span class="news-item-date">Dec 2026</span>
+                    <span>Published this site with a zero-build HTML/CSS/JS setup.</span>
+                  </li>
+                  <li>
+                    <span class="news-item-date">Dec 2026</span>
+                    <span>Added note: <a href="notes/sample-note.html">Designing small, zero-build personal websites</a>.</span>
+                  </li>
+                </ul>
+              </details>
+
+              <details class="news-month">
+                <summary>
+                  <span class="news-date">Sep 2026</span>
+                  <span class="news-summary-text">Open-sourced TraceLite CLI v1.2, spoke at local meetup</span>
+                  <span class="news-toggle-icon" aria-hidden="true"></span>
+                </summary>
+                <ul class="news-list">
+                  <li>
+                    <span class="news-item-date">Sep 2026</span>
+                    <span>Released <a href="#Projects" data-tab-target="Projects">TraceLite CLI v1.2</a> with JSON streaming filters and faster startup.</span>
+                  </li>
+                  <li>
+                    <span class="news-item-date">Sep 2026</span>
+                    <span>Shared a short lightning talk on structured logging at a local backend meetup.</span>
+                  </li>
+                </ul>
+              </details>
+
+              <details class="news-month">
+                <summary>
+                  <span class="news-date">May 2026</span>
+                  <span class="news-summary-text">Led API latency reduction effort at Acme Systems</span>
+                  <span class="news-toggle-icon" aria-hidden="true"></span>
+                </summary>
+                <ul class="news-list">
+                  <li>
+                    <span class="news-item-date">May 2026</span>
+                    <span>Cut p99 API latency by 42% by batching downstream reads and tightening cache TTLs.</span>
+                  </li>
+                </ul>
+              </details>
+
+              <details class="news-month is-year">
+                <summary>
+                  <span class="news-date">2025</span>
+                  <span class="news-summary-text">Shipped job scheduler v2, joined mentoring circle</span>
+                  <span class="news-toggle-icon" aria-hidden="true"></span>
+                </summary>
+                <ul class="news-list">
+                  <li>
+                    <span class="news-item-date">Oct 2025</span>
+                    <span>Completed zero-downtime migration to internal job scheduler v2 across 12 services.</span>
+                  </li>
+                  <li>
+                    <span class="news-item-date">Mar 2025</span>
+                    <span>Started mentoring two junior engineers on system design and code review practices.</span>
+                  </li>
+                </ul>
+              </details>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== PROJECTS TAB ==================== -->
+        <section class="section-block main-tab-panel" id="Projects" role="tabpanel" aria-labelledby="tab-projects" hidden>
+          <h2 class="section-title centered">Projects</h2>
+          <p class="section-lede">Selected engineering systems, web tools, and open-source experiments. Replace these placeholders with your own repositories and demos.</p>
+
+          <!-- Category Filter Bar -->
+          <div class="filter-bar">
+            <div class="filter-buttons" role="group" aria-label="Filter projects by category">
+              <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+              <button class="filter-btn" type="button" data-filter="systems" aria-pressed="false">Systems</button>
+              <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web &amp; Tools</button>
+              <button class="filter-btn" type="button" data-filter="oss" aria-pressed="false">Open Source</button>
+            </div>
+            <span class="filter-count" id="project-filter-status" aria-live="polite">Showing 6 projects</span>
+          </div>
+
+          <!-- EDIT: Replace featured project cards with your own flagship work -->
+          <div class="project-stack">
+            <article class="project-card blue" data-category="systems">
+              <div class="visual-box" aria-hidden="true">
+                <svg class="hero-icon" viewBox="0 0 48 48">
+                  <rect x="6" y="8" width="36" height="10" rx="2.5"></rect>
+                  <rect x="6" y="22" width="36" height="10" rx="2.5"></rect>
+                  <path d="M12 13h2M12 27h2M18 13h14M18 27h10"></path>
+                  <path d="M24 32v8M16 40h16"></path>
+                </svg>
+              </div>
+              <div class="project-body">
+                <p class="project-eyebrow">Systems · Distributed Queue</p>
+                <h3 class="project-title"><a href="https://github.com/martinezlc99" target="_blank" rel="noopener">QueueWatch</a></h3>
+                <p class="project-description">Real-time worker queue monitor and dead-letter inspector built with Go, PostgreSQL, and lightweight Server-Sent Events for small engineering teams.</p>
+                <div class="metrics" aria-label="QueueWatch metrics">
+                  <div class="metric">
+                    <strong>12k/s</strong>
+                    <span>Events ingested</span>
+                  </div>
+                  <div class="metric">
+                    <strong>&lt;35 ms</strong>
+                    <span>Median UI lag</span>
+                  </div>
+                  <div class="metric">
+                    <strong>Go + TS</strong>
+                    <span>Core stack</span>
+                  </div>
+                </div>
+              </div>
+              <div class="examples">
+                <h3>Links</h3>
+                <ul>
+                  <li><a href="https://github.com/martinezlc99" target="_blank" rel="noopener"><span class="link-label">GitHub Repo</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+                  <li><a href="https://github.com/martinezlc99" target="_blank" rel="noopener"><span class="link-label">Live Demo</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+                  <li><a href="notes/sample-note.html"><span class="link-label">Design Note</span><span class="arrow" aria-hidden="true">→</span></a></li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project-card green" data-category="web">
+              <div class="visual-box" aria-hidden="true">
+                <svg class="hero-icon" viewBox="0 0 48 48">
+                  <rect x="6" y="9" width="36" height="30" rx="3"></rect>
+                  <path d="M6 16h36"></path>
+                  <path d="M14 25l5 5 11-11"></path>
+                  <path d="M14 33h18"></path>
+                </svg>
+              </div>
+              <div class="project-body">
+                <p class="project-eyebrow">Web &amp; Tools · Local-First App</p>
+                <h3 class="project-title"><a href="https://github.com/martinezlc99" target="_blank" rel="noopener">FieldNotes Planner</a></h3>
+                <p class="project-description">Fast, keyboard-first project log and daily checklist backed by local storage and plain Markdown export. Designed for zero cloud lock-in and instant startup.</p>
+                <div class="metrics" aria-label="FieldNotes Planner metrics">
+                  <div class="metric">
+                    <strong>18 KB</strong>
+                    <span>Gzipped bundle</span>
+                  </div>
+                  <div class="metric">
+                    <strong>Offline</strong>
+                    <span>Works anywhere</span>
+                  </div>
+                  <div class="metric">
+                    <strong>MD / JSON</strong>
+                    <span>Open export</span>
+                  </div>
+                </div>
+              </div>
+              <div class="examples">
+                <h3>Links</h3>
+                <ul>
+                  <li><a href="https://github.com/martinezlc99" target="_blank" rel="noopener"><span class="link-label">GitHub Repo</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+                  <li><a href="https://github.com/martinezlc99" target="_blank" rel="noopener"><span class="link-label">Live Demo</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+                  <li><a href="https://github.com/martinezlc99" target="_blank" rel="noopener"><span class="link-label">Changelog</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project-card slate" data-category="oss">
+              <div class="visual-box" aria-hidden="true">
+                <svg class="hero-icon" viewBox="0 0 48 48">
+                  <path d="M16 18l-6 6 6 6"></path>
+                  <path d="M32 18l6 6-6 6"></path>
+                  <path d="M27 12l-6 24"></path>
+                </svg>
+              </div>
+              <div class="project-body">
+                <p class="project-eyebrow">Open Source · CLI Utility</p>
+                <h3 class="project-title"><a href="https://github.com/martinezlc99" target="_blank" rel="noopener">TraceLite CLI</a></h3>
+                <p class="project-description">Single-binary command-line tool that filters, formats, and summarizes structured JSON logs right in your terminal with jq-free ergonomics.</p>
+                <div class="metrics" aria-label="TraceLite CLI metrics">
+                  <div class="metric">
+                    <strong>1.8 MB</strong>
+                    <span>Static binary</span>
+                  </div>
+                  <div class="metric">
+                    <strong>450 MB/s</strong>
+                    <span>Stream parsing</span>
+                  </div>
+                  <div class="metric">
+                    <strong>MIT</strong>
+                    <span>License</span>
+                  </div>
+                </div>
+              </div>
+              <div class="examples">
+                <h3>Links</h3>
+                <ul>
+                  <li><a href="https://github.com/martinezlc99" target="_blank" rel="noopener"><span class="link-label">GitHub Repo</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+                  <li><a href="https://github.com/martinezlc99" target="_blank" rel="noopener"><span class="link-label">Docs &amp; Usage</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+                  <li><a href="https://github.com/martinezlc99" target="_blank" rel="noopener"><span class="link-label">Releases</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <!-- EDIT: Replace smaller tools/experiments -->
+          <h3 class="subsection-title">More Tools &amp; Experiments</h3>
+          <ul class="mini-projects-list">
+            <li class="mini-project-item" data-category="oss">
+              <a class="mini-project-name" href="https://github.com/martinezlc99" target="_blank" rel="noopener">dotfiles-minimal</a>
+              <span class="mini-project-desc">Reproducible macOS &amp; Linux shell, tmux, and editor configuration.</span>
+              <span class="mini-project-meta">Shell · OSS</span>
+            </li>
+            <li class="mini-project-item" data-category="systems">
+              <a class="mini-project-name" href="https://github.com/martinezlc99" target="_blank" rel="noopener">pg-explain-diff</a>
+              <span class="mini-project-desc">Small script comparing PostgreSQL query plans before and after index changes.</span>
+              <span class="mini-project-meta">Python · Systems</span>
+            </li>
+            <li class="mini-project-item" data-category="web">
+              <a class="mini-project-name" href="https://github.com/martinezlc99" target="_blank" rel="noopener">csv-peek</a>
+              <span class="mini-project-desc">Browser-side CSV inspector that keeps sensitive files off remote servers.</span>
+              <span class="mini-project-meta">HTML/JS · Web</span>
+            </li>
+          </ul>
+
+          <div class="collab">
+            <div>
+              <h3>Interested in collaborating or talking engineering?</h3>
+              <p>Always glad to trade notes on systems design, developer tooling, or open-source projects.</p>
+            </div>
+            <a class="btn-primary" href="mailto:martinezlc99@gmail.com">Get in touch</a>
+          </div>
+        </section>
+
+        <!-- ==================== EXPERIENCE TAB ==================== -->
+        <section class="section-block main-tab-panel" id="Experience" role="tabpanel" aria-labelledby="tab-experience" hidden>
+          <h2 class="section-title centered">Experience</h2>
+          <p class="section-lede">Engineering roles, impact highlights, and core technical stack. See the <a class="inline-action-link" href="#Resume" data-tab-target="Resume">Resume tab</a> for a printable one-page summary.</p>
+
+          <!-- EDIT: Replace roles, dates, bullets, and tech tags with your real history -->
+          <div class="experience-list">
+            <article class="experience-entry">
+              <div class="experience-header">
+                <h3 class="experience-role">Senior Software Engineer · <span class="experience-company">Acme Systems</span></h3>
+                <div class="experience-meta">
+                  <span>2024–Present</span>
+                  <span aria-hidden="true">·</span>
+                  <span>City, State</span>
+                </div>
+              </div>
+              <p class="experience-summary">Technical lead on the platform infrastructure team powering internal APIs, job scheduling, and observability.</p>
+              <ul class="experience-bullets">
+                <li>Reduced p99 API latency by 42% by redesigning hot-path batching, connection pooling, and Redis caching across 8 services.</li>
+                <li>Led zero-downtime rollout of an idempotent background job scheduler processing 4M+ tasks per day.</li>
+                <li>Standardized OpenTelemetry tracing and on-call runbooks, cutting median incident triage time from 28 to 11 minutes.</li>
+              </ul>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>Go</li>
+                <li>PostgreSQL</li>
+                <li>Redis</li>
+                <li>Docker</li>
+                <li>Kubernetes</li>
+                <li>TypeScript</li>
+              </ul>
+            </article>
+
+            <article class="experience-entry">
+              <div class="experience-header">
+                <h3 class="experience-role">Software Engineer · <span class="experience-company">Northwind Labs</span></h3>
+                <div class="experience-meta">
+                  <span>2022–2024</span>
+                  <span aria-hidden="true">·</span>
+                  <span>City, State</span>
+                </div>
+              </div>
+              <p class="experience-summary">Full-stack engineer building customer-facing analytics workflows and backend ingestion pipelines.</p>
+              <ul class="experience-bullets">
+                <li>Built a multi-tenant reporting API and interactive dashboard serving 300+ enterprise teams with sub-second filters.</li>
+                <li>Automated CI/CD checks and database migration previews, decreasing failed production deploys by 60%.</li>
+                <li>Collaborated with product designers to ship an accessible keyboard-shortcut navigation system across the web app.</li>
+              </ul>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>TypeScript</li>
+                <li>Python</li>
+                <li>React</li>
+                <li>PostgreSQL</li>
+                <li>AWS</li>
+                <li>GitHub Actions</li>
+              </ul>
+            </article>
+
+            <article class="experience-entry">
+              <div class="experience-header">
+                <h3 class="experience-role">Software Engineering Intern · <span class="experience-company">Contoso Cloud</span></h3>
+                <div class="experience-meta">
+                  <span>Summer 2021</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Remote</span>
+                </div>
+              </div>
+              <p class="experience-summary">Intern on the developer experience team focused on CLI ergonomics and test reliability.</p>
+              <ul class="experience-bullets">
+                <li>Implemented parallelized artifact uploads in the internal deploy CLI, cutting average deploy times by 35%.</li>
+                <li>Wrote integration test fixtures that eliminated top 5 flaky test failures across nightly CI runs.</li>
+              </ul>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>Go</li>
+                <li>Linux</li>
+                <li>Bash</li>
+                <li>Git</li>
+              </ul>
+            </article>
+
+            <div class="experience-folded is-hidden">
+              <article class="experience-entry">
+                <div class="experience-header">
+                  <h3 class="experience-role">Undergraduate Research Assistant · <span class="experience-company">State University Systems Lab</span></h3>
+                  <div class="experience-meta">
+                    <span>2020–2021</span>
+                    <span aria-hidden="true">·</span>
+                    <span>City, State</span>
+                  </div>
+                </div>
+                <p class="experience-summary">Assisted graduate researchers with benchmarking scripts and reproducible Linux container environments.</p>
+                <ul class="experience-bullets">
+                  <li>Built automated Python benchmarking harnesses comparing storage engine throughput across NVMe workloads.</li>
+                  <li>Maintained lab documentation and onboarding scripts for incoming student researchers.</li>
+                </ul>
+                <ul class="tech-tags" aria-label="Technologies used">
+                  <li>Python</li>
+                  <li>C</li>
+                  <li>Linux</li>
+                  <li>Docker</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <button class="fold-toggle fold-toggle--flush" type="button" aria-expanded="false" data-label-show="Show earlier experience" data-label-hide="Hide earlier experience">
+            <span class="fold-label">Show earlier experience</span>
+            <svg class="fold-caret" viewBox="0 0 10 10" aria-hidden="true"><path d="M2.2 3.6 L5 6.4 L7.8 3.6" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </button>
+
+          <!-- EDIT: Update core technical skills -->
+          <h3 class="subsection-title">Core Technical Skills</h3>
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h4>Languages</h4>
+              <p>Go, TypeScript, Python, SQL, C, HTML/CSS, Bash</p>
+            </div>
+            <div class="skill-group">
+              <h4>Backend &amp; Distributed Systems</h4>
+              <p>REST &amp; gRPC APIs, PostgreSQL, Redis, Message Queues, Caching, OpenTelemetry</p>
+            </div>
+            <div class="skill-group">
+              <h4>Infrastructure &amp; DevOps</h4>
+              <p>Linux, Docker, Kubernetes, AWS, Terraform, GitHub Actions, Prometheus</p>
+            </div>
+            <div class="skill-group">
+              <h4>Frontend &amp; Tooling</h4>
+              <p>Semantic HTML, Modern CSS, JavaScript, React, Accessibility (WCAG), CLI Design</p>
+            </div>
+          </div>
+
+          <!-- EDIT: Update education details -->
+          <h3 class="subsection-title">Education</h3>
+          <ul class="education-list">
+            <li>
+              <div>
+                <span class="education-degree">B.S. in Computer Science</span>
+                <span class="education-school">State University — Magna Cum Laude · Teaching Assistant, Data Structures</span>
+              </div>
+              <span class="education-date">2018–2022</span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- ==================== WRITING TAB ==================== -->
+        <section class="section-block main-tab-panel" id="Writing" role="tabpanel" aria-labelledby="tab-writing" hidden>
+          <h2 class="section-title centered">Writing</h2>
+          <p class="section-lede">Occasional notes on software engineering, simple architecture, and tools worth building.</p>
+
+          <!-- EDIT: Duplicate notes/sample-note.html to add new essays and link them below -->
+          <ul class="writing-list">
+            <li class="writing-item">
+              <span class="writing-date">Dec 2026</span>
+              <div>
+                <a class="writing-title" href="notes/sample-note.html">Designing small, zero-build personal websites</a>
+                <span class="writing-meta">· 3 min read</span>
+                <p class="writing-excerpt">Why plain HTML, CSS, and a tiny script remain surprisingly resilient for portfolios and engineering notes — and when it actually makes sense to reach for a generator.</p>
+              </div>
+            </li>
+            <li class="writing-item">
+              <span class="writing-date">Aug 2026</span>
+              <div>
+                <a class="writing-title" href="https://github.com/martinezlc99" target="_blank" rel="noopener">Practical lessons from trimming p99 API latency <span aria-hidden="true">↗</span></a>
+                <span class="writing-meta">· External draft</span>
+                <p class="writing-excerpt">A checklist covering connection pooling, accidental N+1 reads, sensible timeouts, and measuring before optimizing.</p>
+              </div>
+            </li>
+            <li class="writing-item">
+              <span class="writing-date">Apr 2026</span>
+              <div>
+                <a class="writing-title" href="https://github.com/martinezlc99" target="_blank" rel="noopener">Notes on writing boring, maintainable CLIs <span aria-hidden="true">↗</span></a>
+                <span class="writing-meta">· External draft</span>
+                <p class="writing-excerpt">Clear flags, predictable exit codes, plain-text stdout, and keeping help output useful for future you.</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- ==================== RESUME TAB ==================== -->
+        <section class="section-block main-tab-panel" id="Resume" role="tabpanel" aria-labelledby="tab-resume" hidden>
+          <h2 class="section-title centered">Resume</h2>
+
+          <div class="resume-toolbar">
+            <p class="resume-toolbar-note">Print or save directly as a clean PDF, or add a sanitized PDF at <code>assets/resume.pdf</code>.</p>
+            <div>
+              <button class="btn-primary" id="print-resume-btn" type="button">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6"></path><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="7"></rect></svg>
+                <span>Print / Save as PDF</span>
+              </button>
+              <!-- Optional: once you place assets/resume.pdf in the repo, uncomment this link:
+              <a class="btn-primary" href="assets/resume.pdf" download>Download PDF</a>
+              -->
+            </div>
+          </div>
+
+          <!-- Source: LCM Resume - 20 Jul 2026.pdf -->
+          <article class="resume-sheet" aria-label="Printable resume">
+            <header class="resume-header">
+              <div>
+                <h3 class="resume-name">Luis C. Martinez</h3>
+                <p class="resume-headline">Associate Director, System Engineering · Collins Aerospace</p>
+              </div>
+              <div class="resume-contact">
+                <span>Cedar Rapids, IA</span>
+                <a href="mailto:martinezlc99@gmail.com">martinezlc99@gmail.com</a>
+                <a href="https://github.com/martinezlc99" target="_blank" rel="noopener">github.com/martinezlc99</a>
+                <span>martinezlc99.github.io</span>
+              </div>
+            </header>
+
+            <section class="resume-section">
+              <h4 class="resume-section-heading">Employment</h4>
+
+              <div class="resume-entry">
+                <div class="resume-entry-top">
+                  <span class="resume-entry-title">Associate Director, System Engineering</span>
+                  <span class="resume-entry-meta">October 2023 – Present</span>
+                </div>
+                <p class="resume-entry-org">Collins Aerospace</p>
+                <p class="resume-entry-context">Founding leader and architect of the Avionics Common Development Environment (ACDE), chartered to modernize system and software engineering across the Avionics SBU and later all of Collins Aerospace.</p>
+                <ul class="resume-bullets">
+                  <li>Led the common system verification effort; worked with critical team to create a first-of-a-kind virtual verification environment — 1,300+ procedures running overnight as compared to weeks of engineering effort previously.</li>
+                  <li>Applied modern DevOps practices to system and software engineering process, greatly increasing DO-178C and ARP4754B certification readiness while reducing cycle time and improving quality and process adherence.</li>
+                  <li>SysML v2 acolyte — partnered with internal SMEs and open-source representatives to create a backlog for a model-based, digital engineering system engineering framework and process.</li>
+                  <li>Continued mentor to engineers across business units and engineering disciplines — prepared tomorrow’s leaders.</li>
+                </ul>
+              </div>
+
+              <div class="resume-entry">
+                <div class="resume-entry-top">
+                  <span class="resume-entry-title">Senior Engineering Manager</span>
+                  <span class="resume-entry-meta">April 2014 – October 2023</span>
+                </div>
+                <p class="resume-entry-org">Collins Aerospace</p>
+                <p class="resume-entry-context">Cognizant manager for EEJ and G280 systems engineering teams through 2018, then transferred to be the engineering manager for the Fusion Architecture C systems engineering team (M204 program), including new product development of the AFD-3200 Touchscreen Controller.</p>
+                <ul class="resume-bullets">
+                  <li>Focal for Fusion systems engineering transition to SysDevOps initiatives — migrated team to Robot Framework-based verification utilizing Computer Vision technologies from Collins Advanced Technology; lauded by VP and Executive Director of Engineering for efforts to modernize development practices.</li>
+                  <li>Frequently selected to lead initiatives across Avionics — led modernized TSO Compliance approach; additionally worked with company TCRs and engineering teams to develop a new process for OPR approvals.</li>
+                  <li>SME in avionics systems engineering development; voting member of the Avionics Engineering Process Council.</li>
+                  <li>Mentored up to 20 team members and fostered professional development; three team members transitioned to engineering manager roles within the last four years alone.</li>
+                </ul>
+              </div>
+
+              <div class="resume-entry">
+                <div class="resume-entry-top">
+                  <span class="resume-entry-title">Senior Systems Engineer</span>
+                  <span class="resume-entry-meta">August 2007 – April 2014</span>
+                </div>
+                <p class="resume-entry-org">Rockwell Collins</p>
+                <p class="resume-entry-context">Joined the company as a senior engineer responsible for the avionics development of a new business jet.</p>
+                <ul class="resume-bullets">
+                  <li>Worked with customer and internal/external certification authorities on a first-ever ARP4754 certification.</li>
+                  <li>Created system and software requirements for complex avionics systems; utilized model-based development methods and tools to develop and verify safety-critical embedded software applications.</li>
+                  <li>As Project Engineer, led the Change Control Board; ensured all new change requests/problem reports were within project scope and adequately written/documented to allow engineering implementation to proceed.</li>
+                </ul>
+              </div>
+
+              <div class="resume-entry">
+                <div class="resume-entry-top">
+                  <span class="resume-entry-title">Officer (Captain)</span>
+                  <span class="resume-entry-meta">May 1999 – August 2007</span>
+                </div>
+                <p class="resume-entry-org">United States Air Force</p>
+                <p class="resume-entry-context">Served as an officer in various locations, holding multiple leadership positions of increasing responsibility.</p>
+                <ul class="resume-bullets">
+                  <li>Successfully supported major Air Force IT initiatives; consolidated over 200 web pages and custom applications to the centrally managed Air Force portal.</li>
+                  <li>Led development activities of OS/390 mainframe ground stations supporting the GPS and Defense Satellite Program satellite constellations; supported launch and early orbit activities for five GPS Block II-R satellites.</li>
+                </ul>
+              </div>
+            </section>
+
+            <section class="resume-section">
+              <h4 class="resume-section-heading">Education</h4>
+
+              <div class="resume-entry">
+                <div class="resume-entry-top">
+                  <span class="resume-entry-title">Iowa State University</span>
+                  <span class="resume-entry-meta">December 2010</span>
+                </div>
+                <p class="resume-entry-org">Ames, IA</p>
+                <ul class="resume-bullets">
+                  <li>M.S., Electrical Engineering</li>
+                </ul>
+              </div>
+
+              <div class="resume-entry">
+                <div class="resume-entry-top">
+                  <span class="resume-entry-title">United States Air Force Academy</span>
+                  <span class="resume-entry-meta">May 1999</span>
+                </div>
+                <p class="resume-entry-org">Colorado Springs, CO</p>
+                <ul class="resume-bullets">
+                  <li>B.S., Electrical Engineering</li>
+                </ul>
+              </div>
+            </section>
+
+            <section class="resume-section">
+              <h4 class="resume-section-heading">Technical Experience</h4>
+              <p class="resume-subheading">Professional Projects (sample)</p>
+              <ul class="resume-project-list">
+                <li><strong>Patent:</strong> “Streaming Compression of Periodic Binary Avionics Data” — June 2018</li>
+                <li><strong>Designated Strategic Information:</strong> “Method of Applying Image Segmentation to Enable Semi-Supervised Training for Detection of Avionics Symbology” — August 2024</li>
+                <li><strong>Defensive Publication:</strong> “Textual SysML v2 Version Control System” — February 2026</li>
+                <li><strong>IEEE Journal:</strong> “The Next Generation Avionics Transition: Optimization Techniques and Challenges Utilizing Machine Learning” — published February 2026</li>
+              </ul>
+            </section>
+
+            <section class="resume-section">
+              <h4 class="resume-section-heading">Additional Experience and Awards</h4>
+              <ul class="resume-bullets">
+                <li>Veteran — Captain, United States Air Force, Honorable Discharge</li>
+              </ul>
+            </section>
+
+            <section class="resume-section">
+              <h4 class="resume-section-heading">Languages and Technologies</h4>
+              <div class="resume-skills">
+                <p><strong>Software languages:</strong> Python; C/C++; JavaScript/TypeScript; Go; Rust; SysML v2 textual and graphical notation</p>
+                <p><strong>Tools &amp; Technologies:</strong> Jama, DOORS, Wireshark, TCP/IP (AFDX), SQL, Subversion/Git, Jira, AI/ML technology stacks with significant knowledge in computer vision and LLM agent harnesses</p>
+              </div>
+            </section>
+          </article>
+        </section>
+
+        <!-- Subtle Footer -->
+        <footer class="site-footer">
+          <p>© 2026 Luis C. Martinez · Built with plain HTML, CSS &amp; JS · Hosted on GitHub Pages</p>
+        </footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

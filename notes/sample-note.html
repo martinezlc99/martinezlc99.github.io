@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDIT: Update article title and description -->
+  <title>Designing small, zero-build personal websites — Luis C. Martinez</title>
+  <meta name="description" content="A short engineering note on building fast, durable personal websites with plain HTML, CSS, and JavaScript.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="top-nav">
+    <div class="container nav-container">
+      <a href="../index.html" class="nav-name">Luis C. Martinez</a>
+      <nav aria-label="Primary">
+        <ul class="nav-menu-horizontal">
+          <li><a href="../index.html#About">About</a></li>
+          <li><a href="../index.html#Projects">Projects</a></li>
+          <li><a href="../index.html#Experience">Experience</a></li>
+          <li><a href="../index.html#Writing" aria-current="page">Writing</a></li>
+          <li><a href="../index.html#Resume">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="note-page">
+    <a class="note-back" href="../index.html#Writing">← Back to Writing</a>
+
+    <article>
+      <header class="note-header">
+        <h1 class="note-title">Designing small, zero-build personal websites</h1>
+        <p class="note-meta">Dec 2026 · 3 min read · Placeholder note</p>
+      </header>
+
+      <div class="note-prose">
+        <p>Personal sites have a quiet superpower: they rarely need complex tooling. When a site consists of a profile, a project list, an experience timeline, and a handful of essays, plain HTML and CSS stay readable, fast, and effortless to revisit years later.</p>
+
+        <h2>What you gain without a build step</h2>
+        <ul>
+          <li><strong>Zero maintenance churn:</strong> no lockfiles, breaking compiler upgrades, or stale dependencies to debug when you just want to update a job title.</li>
+          <li><strong>Instant deploys:</strong> push to <code>main</code> and GitHub Pages serves the exact files you wrote.</li>
+          <li><strong>Predictable performance:</strong> a single stylesheet and a few kilobytes of JavaScript render faster than most hydrated bundles.</li>
+        </ul>
+
+        <h2>Keeping local previews simple</h2>
+        <p>Because there is nothing to compile, previewing the entire site locally takes one built-in Python command:</p>
+
+        <pre><code># Run from the repository root
+python3 -m http.server 8000
+# Open http://localhost:8000 in your browser</code></pre>
+
+        <h2>When to graduate to a generator</h2>
+        <p>If you eventually start publishing dozens of Markdown posts with shared layouts, RSS feeds, or syntax-highlighted series, moving this exact stylesheet into a lightweight static generator like Astro takes less than an hour. Until then, keeping the stack small lets you spend time on writing and projects instead of build config.</p>
+      </div>
+    </article>
+
+    <footer class="site-footer">
+      <p>© 2026 Luis C. Martinez · <a href="../index.html#Writing">All writing</a></p>
+    </footer>
+  </main>
+</body>
+</html>
